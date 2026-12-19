@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">غير متاح</string>
+    <string name="app_subtitle">تحويل المكالمات السريع</string>
+
+    <!-- Status -->
+    <string name="status_active">غير متاح — مفعّل</string>
+    <string name="status_inactive">الخط متاح الآن</string>
+    <string name="status_active_short">مفعّل</string>
+    <string name="status_inactive_short">متاح</string>
+    <string name="status_hint_tracked">الحالة تقديرية حسب آخر ضغطة — تأكد من الشبكة عبر *#21#</string>
+
+    <!-- Primary Actions -->
+    <string name="action_activate">تفعيل غير متاح</string>
+    <string name="action_cancel">إلغاء الخدمة</string>
+    <string name="action_check_status">فحص الحالة</string>
+    <string name="action_add_custom">إضافة كود مخصص</string>
+    <string name="action_pin_widget">إضافة ويدجت للشاشة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel_dialog">تراجع</string>
+    <string name="action_delete">حذف</string>
+
+    <!-- Sections -->
+    <string name="section_network">الشبكة</string>
+    <string name="section_codes">أكواد التفعيل</string>
+    <string name="section_settings">طريقة التشغيل</string>
+    <string name="section_widget">ويدجت الشاشة الرئيسية</string>
+
+    <!-- Mode Settings -->
+    <string name="mode_direct_title">اتصال مباشر بضغطة واحدة</string>
+    <string name="mode_direct_on">ينفّذ الكود فوراً بدون فتح لوحة الاتصال</string>
+    <string name="mode_direct_off">يفتح لوحة الاتصال جاهزة لتختار الشريحة وتضغط اتصال</string>
+    <string name="cancel_mode_title">كود الإلغاء</string>
+    <string name="cancel_mode_all">إلغاء الكل ##002#</string>
+    <string name="cancel_mode_21">تحويل الكل ##21#</string>
+
+    <!-- Widget -->
+    <string name="widget_control_label">غير متاح — تفعيل وإلغاء</string>
+    <string name="widget_control_desc">زران سريعان لتفعيل أو إلغاء خدمة غير متاح من الشاشة الرئيسية</string>
+    <string name="widget_compact_label">غير متاح — زر سريع</string>
+    <string name="widget_compact_desc">زر واحد للتبديل بين تفعيل وإلغاء الخدمة</string>
+    <string name="widget_btn_activate">تفعيل</string>
+    <string name="widget_btn_cancel">إلغاء</string>
+    <string name="widget_promo_title">تحكّم أسرع من الشاشة الرئيسية</string>
+    <string name="widget_promo_desc">أضف الويدجت للتفعيل والإلغاء بدون فتح التطبيق</string>
+    <string name="widget_pin_unsupported">اضغط مطولاً على الشاشة الرئيسية ← التطبيقات المصغّرة ← غير متاح</string>
+    <string name="widget_pin_requested">أكمل إضافة الويدجت من النافذة المنبثقة</string>
+
+    <!-- Info Sheet -->
+    <string name="info_sheet_title">كيف تعمل الخدمة في مصر؟</string>
+    <string name="info_how_title">السر وراء *21*</string>
+    <string name="info_how_body">هذه الأكواد هي خاصية «تحويل جميع المكالمات» القياسية في شبكات GSM. عند توجيه مكالماتك إلى رقم خدمة أو رقم غير مستخدم، يسمع المتصل رسالة «الرقم غير متاح / خارج الخدمة»، بينما يظل الإنترنت وواتساب والمكالمات الصادرة تعمل بشكل طبيعي.</string>
+    <string name="info_network_title">هل تختلف الأكواد بين الشبكات؟</string>
+    <string name="info_network_body">صيغة التحويل (*21*الرقم# والإلغاء ##002# أو ##21#) موحدة عالمياً لكل الشبكات في مصر. الاختلاف الوحيد هو الرقم المختصر المخصص لكل شركة (مثل 777 و787 و825 على فودافون، و787 على إي آند، أو 0200 كرقم غير صحيح على أغلب الشبكات).</string>
+    <string name="info_sim_title">لو معاك شريحتين (Dual-SIM)</string>
+    <string name="info_sim_body">إذا أردت اختيار الشريحة في كل مرة، أوقف خيار «اتصال مباشر» ليفتح التطبيق لوحة الاتصال جاهزة بالكود. وتأكد أنك تطلب الكود من نفس الشريحة التي تريد تفعيل الخدمة عليها.</string>
+    <string name="info_local_title">آمن ومحلي ١٠٠٪</string>
+    <string name="info_local_body">التطبيق لا يتصل بالإنترنت ولا يرسل أي بيانات خارج هاتفك. كل وظيفته حفظ اختيارك وتشغيل كود الشبكة الرسمي محلياً.</string>
+
+    <!-- Custom Code Dialog -->
+    <string name="custom_dialog_title">إضافة كود أو رقم تحويل مخصص</string>
+    <string name="custom_dialog_label_name">وصف مختصر (اختياري)</string>
+    <string name="custom_dialog_label_code">الرقم أو الكود الكامل</string>
+    <string name="custom_dialog_hint_code">مثال: 0200 أو *21*777#</string>
+    <string name="custom_dialog_error">أدخل أرقاماً فقط أو كوداً صحيحاً ينتهي بـ #</string>
+    <string name="custom_default_label">كود مخصص</string>
+
+    <!-- Toasts / Feedback -->
+    <string name="toast_dialing">جارٍ طلب %1$s</string>
+    <string name="toast_opening_dialer">افتح الاتصال ونفّذ %1$s</string>
+    <string name="toast_permission_denied">تم التبديل لفتح لوحة الاتصال بدون إذن مكالمات</string>
+    <string name="toast_no_dialer">لا يوجد تطبيق اتصال متاح على هذا الجهاز</string>
+    <string name="toast_copied">تم نسخ الكود %1$s</string>
+    <string name="cd_info_button">معلومات وشرح الأكواد</string>
+    <string name="cd_toggle_service">تبديل حالة خدمة غير متاح</string>
+    <string name="cd_copy_code">نسخ الكود</string>
+    <string name="cd_delete_custom">حذف الكود المخصص</string>
+    <string name="cd_widget_icon">أيقونة حالة الخدمة</string>
+</resources>
